@@ -1,1 +1,1 @@
-![DB](https://www.dropbox.com/s/o4440zd4bukpvxb/nattomaki_db.png?dl=1)
+![DB](https://www.dropbox.com/s/o4440zd4bukpvxb/nattomaki_db.png)
